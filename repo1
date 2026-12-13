@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <h1 class="class1">CSS practice</h1>
+ <h1 class="class2">CSS P/W</h1>
+ <p class="class3">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Placeat perspiciatis, aliquid harum eveniet molestiae porro sapiente ut, nam natus reprehenderit doloremque ex corrupti iusto. Veniam impedit excepturi fuga nobis praesentium.</p>
+<p class="class4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis porro consequatur a eos recusandae quod. Facilis, rem aliquid. Cum animi nobis vero consectetur accusantium, illum in rem provident, obcaecati quos ab eaque cupiditate totam ipsum reprehenderit quas dolore minus minima. Voluptatum commodi quas reiciendis? Fuga dolorum repellendus veritatis, molestiae incidunt maiores dolore quasi ex a repellat, quas exercitationem, beatae nam natus officia amet assumenda eaque ab dolorem nihil. Cumque id ipsum, ea perspiciatis perferendis ipsam voluptate porro doloremque quis ipsa minus unde assumenda sequi rem quam temporibus deleniti odio nisi quaerat distinctio eos dignissimos ratione eius nesciunt? Nostrum ducimus laboriosam accusamus, id iste voluptatem distinctio totam modi odit quos quia incidunt magnam veniam rem delectus quo voluptate illo eius quis ex inventore harum minima laudantium laborum? Incidunt beatae, officia perferendis, eius voluptates unde consectetur officiis dicta nostrum voluptas ex voluptatibus eum. Repellat ipsa cum tempora pariatur excepturi amet velit. Magni, saepe voluptatum! Asperiores atque officiis ex ut velit reiciendis laborum repellat eius est autem inventore iusto incidunt, veritatis suscipit blanditiis sed, aliquid explicabo at? Sunt illum non sapiente porro? Eos consequuntur blanditiis fugit debitis a dicta aliquid aperiam eius autem totam, vel ab, doloremque quos ex quam, harum vitae incidunt! Itaque rem aspernatur esse, praesentium minima deleniti nemo libero, adipisci maxime, sapiente fuga! Necessitatibus quisquam ratione quidem deleniti. A, rerum suscipit. Alias sed esse in dignissimos dolorem iste aperiam. Nam minima fuga, facilis illum mollitia, asperiores quasi veritatis id assumenda eum enim quis ducimus ex dolorum nulla ullam eos vel itaque doloremque maxime sed deserunt architecto. Harum, iste quisquam veniam repellendus quasi officia doloremque ab incidunt odit aliquam eos perferendis cupiditate voluptatibus praesentium recusandae impedit dolor laudantium. Corrupti molestias fugit harum doloremque dolorem voluptate molestiae in esse aspernatur! Illo at hic temporibus unde, rem sapiente pariatur eaque quidem suscipit illum placeat dolor voluptatibus nostrum deserunt, nemo consequuntur neque qui dolore. Quaerat quo laboriosam dicta error nobis quibusdam beatae voluptatibus adipisci quae reprehenderit, delectus quidem optio non accusamus assumenda odio et officia quasi! Enim, quod. Assumenda debitis laudantium omnis, aspernatur dolorem quam earum eius maiores laboriosam dolorum, voluptatum deserunt culpa minus! Voluptates iure amet pariatur tenetur ipsa architecto neque quasi, sint optio incidunt quibusdam, est perferendis earum harum dolorem cum ullam. Neque consequuntur numquam ipsam nihil commodi incidunt ratione itaque tenetur, dolores voluptatibus facilis delectus quod fugiat esse sed. Deserunt, necessitatibus! Quaerat asperiores ex quidem ullam culpa, atque quibusdam enim odit tenetur amet et possimus similique, labore dicta libero magnam corrupti ipsa adipisci est. Nesciunt praesentium sunt atque similique quo itaque eligendi soluta corporis fuga molestias. Est ab laudantium illo, culpa, unde odit repellat esse blanditiis qui animi odio excepturi id quis? Unde, dolorem magni vitae, distinctio deleniti tenetur corporis delectus cum saepe corrupti earum. Velit similique incidunt nostrum. Modi, doloribus deserunt! Rem dolores quaerat natus quisquam quia provident sequi odio animi! In porro similique aliquid vel repellat non est ex, tenetur magnam provident vero quos facilis molestias repellendus enim cupiditate aperiam consectetur maiores libero harum? Architecto corrupti eius natus ipsam.</p>
+</body>
+</html>
+.class1{
+    color: rgb(107, 107, 177);
+}
+.class2{
+color: coral;
+text-decoration: underline;
+}
+.class3{
+color: bisque;
+font-weight: lighter;
+}
+.class4{
+color: chocolate;
+font-style: italic;
+}
+body{
+    background-color: rgb(14, 27, 0);
+}
